@@ -1,0 +1,28 @@
+{
+	"id": "videowaves-timer",
+	"name": "Videowaves: Pro Timer",
+	"shortname": "ProTimer",
+	"description": "Professional 16:9 Broadcast Timer control module.",
+	"version": "1.0.0",
+	"license": "MIT",
+	"repository": "https://github.com/videowaves/companion-module-timer",
+	"bugs": "https://github.com/videowaves/companion-module-timer/issues",
+	"maintainers": [
+		{
+			"name": "Videowaves",
+			"email": "support@videowaves.com"
+		}
+	],
+	"runtime": {
+		"type": "javascript",
+		"apiVersion": "1.0.0",
+		"entrypoint": "../main.js"
+	},
+	"capabilities": {
+		"hasConfig": true,
+		"hasActions": true,
+		"hasFeedbacks": false,
+		"hasVariables": false,
+		"hasPresets": true
+	}
+}
