@@ -13,8 +13,17 @@
 			"email": "support@videowaves.com"
 		}
 	],
+	"manufacturer": "Videowaves",
+	"products": [
+		"Pro Timer"
+	],
+	"keywords": [
+		"timer"
+	],
+	"legacyIds": [],
 	"runtime": {
-		"type": "javascript",
+		"type": "node18",
+		"api": "nodejs-ipc",
 		"apiVersion": "1.0.0",
 		"entrypoint": "../main.js"
 	},

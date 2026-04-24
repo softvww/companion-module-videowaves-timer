@@ -10,6 +10,6 @@
   "license": "ISC",
   "description": "Companion module for Videowaves Pro Timer",
   "dependencies": {
-    "@companion-module/base": "^0.5.1"
+    "@companion-module/base": "^1.8.0"
   }
 }
